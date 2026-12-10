@@ -77,7 +77,8 @@
 --01_primitives-colors-arcticbay-transparancy100-0-arcticbay70: rgba(113,168,181,0.7);
 --01_primitives-colors-arcticbay-transparancy100-0-arcticbay80: rgba(113,168,181,0.8);
 --01_primitives-colors-arcticbay-transparancy100-0-arcticbay90: rgba(113,168,181,0.9);
---01_primitives-colors-arcticbay-transparancy100-0-paleaqua10: rgba(113,168,181,0.1);
+--01_primitives-colors-arcticbay-transparancy100-0-arcticbay10: rgba(113,168,181,0.1);
+--01_primitives-colors-arcticbay-transparancy100-0-paleaqua10: rgba(113,168,181,0.1); /* legacy name, same as arcticbay10 */
 
 
 /* primary - green - stromgreen  */
@@ -108,28 +109,28 @@
 
 /* secondary - abricot - cashmere  */
 
---01_primitives-colors-cashmere-50: #FCF5F0;
---01_primitives-colors-cashmere-100: #F7E8DD;
---01_primitives-colors-cashmere-200: #E9BFA7;
---01_primitives-colors-cashmere-300: #E3AA8E;
---01_primitives-colors-cashmere-400: #D68261;
---01_primitives-colors-cashmere-500: #CD6342;
---01_primitives-colors-cashmere-600: #BF4F37;
---01_primitives-colors-cashmere-700: #9F3D2F;
---01_primitives-colors-cashmere-800: #80332C;
---01_primitives-colors-cashmere-900: #3D3D3D;
---01_primitives-colors-cashmere-950: #292929;
+--01_primitives-colors-cashmere-50: #FEF6EE;
+--01_primitives-colors-cashmere-100: #FDEAD7;
+--01_primitives-colors-cashmere-200: #FBD0AD;
+--01_primitives-colors-cashmere-300: #F8AF79;
+--01_primitives-colors-cashmere-400: #F48A4E;
+--01_primitives-colors-cashmere-500: #F0621F;
+--01_primitives-colors-cashmere-600: #E14915;
+--01_primitives-colors-cashmere-700: #BB3513;
+--01_primitives-colors-cashmere-800: #952C17;
+--01_primitives-colors-cashmere-900: #782616;
+--01_primitives-colors-cashmere-950: #411009;
 
---01_primitives-colors-cashmere-transparancy100-0-cashmere10: rgba(233,191,167,0.1);
---01_primitives-colors-cashmere-transparancy100-0-cashmere100: #E9BFA7;
---01_primitives-colors-cashmere-transparancy100-0-cashmere20: rgba(233,191,167,0.2);
---01_primitives-colors-cashmere-transparancy100-0-cashmere30: rgba(233,191,167,0.3);
---01_primitives-colors-cashmere-transparancy100-0-cashmere40: rgba(233,191,167,0.4);
---01_primitives-colors-cashmere-transparancy100-0-cashmere50: rgba(233,191,167,0.5);
---01_primitives-colors-cashmere-transparancy100-0-cashmere60: rgba(233,191,167,0.6);
---01_primitives-colors-cashmere-transparancy100-0-cashmere70: rgba(233,191,167,0.7);
---01_primitives-colors-cashmere-transparancy100-0-cashmere80: rgba(233,191,167,0.8);
---01_primitives-colors-cashmere-transparancy100-0-cashmere90: rgba(233,191,167,0.9);
+--01_primitives-colors-cashmere-transparancy100-0-cashmere10: rgba(244,138,78,0.1);
+--01_primitives-colors-cashmere-transparancy100-0-cashmere100: #F48A4E;
+--01_primitives-colors-cashmere-transparancy100-0-cashmere20: rgba(244,138,78,0.2);
+--01_primitives-colors-cashmere-transparancy100-0-cashmere30: rgba(244,138,78,0.3);
+--01_primitives-colors-cashmere-transparancy100-0-cashmere40: rgba(244,138,78,0.4);
+--01_primitives-colors-cashmere-transparancy100-0-cashmere50: rgba(244,138,78,0.5);
+--01_primitives-colors-cashmere-transparancy100-0-cashmere60: rgba(244,138,78,0.6);
+--01_primitives-colors-cashmere-transparancy100-0-cashmere70: rgba(244,138,78,0.7);
+--01_primitives-colors-cashmere-transparancy100-0-cashmere80: rgba(244,138,78,0.8);
+--01_primitives-colors-cashmere-transparancy100-0-cashmere90: rgba(244,138,78,0.9);
 
 
 /* secondary - blue - crystal surf  */
@@ -171,13 +172,13 @@
 --01_primitives-colors-deepocean-900: #163E92;
 --01_primitives-colors-deepocean-950: #10224D;
 
---01_primitives-colors-deepocean-transparancy100-0-deepocean10: rgba(51,160,224,0.1);
+--01_primitives-colors-deepocean-transparancy100-0-deepocean10: rgba(16,34,77,0.1);
 --01_primitives-colors-deepocean-transparancy100-0-deepocean100: #10224D;
---01_primitives-colors-deepocean-transparancy100-0-deepocean20: rgba(51,160,224,0.2);
---01_primitives-colors-deepocean-transparancy100-0-deepocean30: rgba(51,160,224,0.3);
---01_primitives-colors-deepocean-transparancy100-0-deepocean40: rgba(51,160,224,0.4);
---01_primitives-colors-deepocean-transparancy100-0-deepocean50: rgba(51,160,224,0.5);
---01_primitives-colors-deepocean-transparancy100-0-deepocean60: rgba(51,160,224,0.6);
+--01_primitives-colors-deepocean-transparancy100-0-deepocean20: rgba(16,34,77,0.2);
+--01_primitives-colors-deepocean-transparancy100-0-deepocean30: rgba(16,34,77,0.3);
+--01_primitives-colors-deepocean-transparancy100-0-deepocean40: rgba(16,34,77,0.4);
+--01_primitives-colors-deepocean-transparancy100-0-deepocean50: rgba(16,34,77,0.5);
+--01_primitives-colors-deepocean-transparancy100-0-deepocean60: rgba(16,34,77,0.6);
 --01_primitives-colors-deepocean-transparancy100-0-deepocean70: rgba(16,34,77,0.7);
 --01_primitives-colors-deepocean-transparancy100-0-deepocean80: rgba(16,34,77,0.8);
 --01_primitives-colors-deepocean-transparancy100-0-deepocean90: rgba(16,34,77,0.9);
@@ -252,6 +253,84 @@
 --01_primitives-colors-winterbreeze-winterbreeze80: rgba(241,255,251,0.8);
 --01_primitives-colors-winterbreeze-winterbreeze90: rgba(241,255,251,0.9);
 
+/* extra - pale plum */
+--01_primitives-colors-paleplum-50: #FAF5FA;
+--01_primitives-colors-paleplum-100: #F6EDF5;
+--01_primitives-colors-paleplum-200: #EFDBEC;
+--01_primitives-colors-paleplum-300: #E4BDDE;
+--01_primitives-colors-paleplum-400: #CC87C1;
+--01_primitives-colors-paleplum-500: #C173B3;
+--01_primitives-colors-paleplum-600: #AB5797;
+--01_primitives-colors-paleplum-700: #92447D;
+--01_primitives-colors-paleplum-800: #7A3A68;
+--01_primitives-colors-paleplum-900: #673459;
+--01_primitives-colors-paleplum-950: #3D1A33;
+--01_primitives-colors-paleplum-transparancy100-0-paleplum90: rgba(204,135,193,0.9);
+--01_primitives-colors-paleplum-transparancy100-0-paleplum80: rgba(204,135,193,0.8);
+--01_primitives-colors-paleplum-transparancy100-0-paleplum70: rgba(204,135,193,0.7);
+--01_primitives-colors-paleplum-transparancy100-0-paleplum60: rgba(204,135,193,0.6);
+--01_primitives-colors-paleplum-transparancy100-0-paleplum50: rgba(204,135,193,0.5);
+--01_primitives-colors-paleplum-transparancy100-0-paleplum40: rgba(204,135,193,0.4);
+--01_primitives-colors-paleplum-transparancy100-0-paleplum30: rgba(204,135,193,0.3);
+--01_primitives-colors-paleplum-transparancy100-0-paleplum20: rgba(204,135,193,0.2);
+--01_primitives-colors-paleplum-transparancy100-0-paleplum10: rgba(204,135,193,0.1);
+
+/* extra - violet */
+--01_primitives-colors-violet-50: #F6F3FF;
+--01_primitives-colors-violet-100: #EEE8FF;
+--01_primitives-colors-violet-200: #DED5FF;
+--01_primitives-colors-violet-300: #C7B3FF;
+--01_primitives-colors-violet-400: #AC88FD;
+--01_primitives-colors-violet-500: #8C4DFA;
+--01_primitives-colors-violet-600: #8635F2;
+--01_primitives-colors-violet-700: #7723DE;
+--01_primitives-colors-violet-800: #631DBA;
+--01_primitives-colors-violet-900: #521A98;
+--01_primitives-colors-violet-950: #320E67;
+--01_primitives-colors-violet-transparancy100-0-violet90: rgba(140,77,250,0.9);
+--01_primitives-colors-violet-transparancy100-0-violet80: rgba(140,77,250,0.8);
+--01_primitives-colors-violet-transparancy100-0-violet70: rgba(140,77,250,0.7);
+--01_primitives-colors-violet-transparancy100-0-violet60: rgba(140,77,250,0.6);
+--01_primitives-colors-violet-transparancy100-0-violet50: rgba(140,77,250,0.5);
+--01_primitives-colors-violet-transparancy100-0-violet40: rgba(140,77,250,0.4);
+--01_primitives-colors-violet-transparancy100-0-violet30: rgba(140,77,250,0.3);
+--01_primitives-colors-violet-transparancy100-0-violet20: rgba(140,77,250,0.2);
+--01_primitives-colors-violet-transparancy100-0-violet10: rgba(140,77,250,0.1);
+
+/* roles - soft pastel fills (NEW, Dec 2026) */
+--01_primitives-colors-soft-blue: #B4CFFE;
+--01_primitives-colors-soft-cyan: #C0F5FF;
+--01_primitives-colors-soft-aqua: #E9F5F2;
+--01_primitives-colors-soft-slate: #AEC1CB;
+--01_primitives-colors-soft-grey: #D9D9D9;
+
+/* roles - sand (NEW, Dec 2026) - relation */
+--01_primitives-colors-sand-50: #FEF7E9;
+--01_primitives-colors-sand-100: #FCEABE;
+--01_primitives-colors-sand-200: #E7CC93;
+--01_primitives-colors-sand-300: #D1AE60;
+--01_primitives-colors-sand-400: #BC9234;
+--01_primitives-colors-sand-500: #A57D20;
+--01_primitives-colors-sand-600: #8F6B20;
+--01_primitives-colors-sand-700: #72520D;
+--01_primitives-colors-sand-800: #583D07;
+--01_primitives-colors-sand-900: #422C06;
+--01_primitives-colors-sand-950: #261804;
+
+/* roles - lagoon (NEW, Dec 2026) - trigger */
+--01_primitives-colors-lagoon-50: #ECFAF9;
+--01_primitives-colors-lagoon-100: #D0F1EF;
+--01_primitives-colors-lagoon-200: #92DEDA;
+--01_primitives-colors-lagoon-300: #7CC7C4;
+--01_primitives-colors-lagoon-400: #5CA7A4;
+--01_primitives-colors-lagoon-500: #45847D;
+--01_primitives-colors-lagoon-600: #2F6866;
+--01_primitives-colors-lagoon-700: #235352;
+--01_primitives-colors-lagoon-800: #1A4240;
+--01_primitives-colors-lagoon-900: #113130;
+--01_primitives-colors-lagoon-950: #061C1C;
+
+
 /* ---------------------- TOKENS ------------------- */
 
 /* background-colors */
@@ -271,5 +350,95 @@
 --00_tokens-text-colors-primary-text: var(--01_primitives-colors-stormgreen-transparancy100-0-stormgreen100);
 --00_tokens-text-colors-secondary-text: var(--01_primitives-colors-deepocean-transparancy100-0-deepocean100);
 --00_tokens-text-colors-invert-text: var(--01_primitives-colors-snow-transparancy100-0-snow100);
+
+/* role tokens - hyperedge building blocks (from rollen-tokens, Dec 2026) */
+/* concept */
+--00_tokens-role-concept-bg-soft: var(--01_primitives-colors-soft-blue);
+--00_tokens-role-concept-border: var(--01_primitives-colors-deepocean-800);
+--00_tokens-role-concept-fg-soft: var(--01_primitives-colors-stormgreen-transparancy100-0-stormgreen100);
+--00_tokens-role-concept-bg-solid: var(--01_primitives-colors-deepocean-800);
+--00_tokens-role-concept-fg-solid: var(--01_primitives-colors-snow-50);
+--00_tokens-role-concept-scale-very-light: var(--01_primitives-colors-deepocean-50);
+--00_tokens-role-concept-scale-light: var(--01_primitives-colors-deepocean-100);
+--00_tokens-role-concept-scale-medium: var(--01_primitives-colors-deepocean-300);
+--00_tokens-role-concept-scale-dark: var(--01_primitives-colors-deepocean-900);
+--00_tokens-role-concept-scale-very-dark: var(--01_primitives-colors-deepocean-950);
+/* builder */
+--00_tokens-role-builder-bg-soft: var(--01_primitives-colors-soft-cyan);
+--00_tokens-role-builder-border: var(--01_primitives-colors-crystalsurf-600);
+--00_tokens-role-builder-fg-soft: var(--01_primitives-colors-stormgreen-transparancy100-0-stormgreen100);
+--00_tokens-role-builder-bg-solid: var(--01_primitives-colors-crystalsurf-600);
+--00_tokens-role-builder-fg-solid: var(--01_primitives-colors-snow-50);
+--00_tokens-role-builder-scale-very-light: var(--01_primitives-colors-crystalsurf-50);
+--00_tokens-role-builder-scale-light: var(--01_primitives-colors-crystalsurf-200);
+--00_tokens-role-builder-scale-medium: var(--01_primitives-colors-crystalsurf-300);
+--00_tokens-role-builder-scale-dark: var(--01_primitives-colors-crystalsurf-600);
+--00_tokens-role-builder-scale-very-dark: var(--01_primitives-colors-crystalsurf-950);
+/* trigger */
+--00_tokens-role-trigger-bg-soft: var(--01_primitives-colors-lagoon-200);
+--00_tokens-role-trigger-border: var(--01_primitives-colors-lagoon-700);
+--00_tokens-role-trigger-fg-soft: var(--01_primitives-colors-stormgreen-transparancy100-0-stormgreen100);
+--00_tokens-role-trigger-bg-solid: var(--01_primitives-colors-lagoon-600);
+--00_tokens-role-trigger-fg-solid: var(--01_primitives-colors-snow-50);
+--00_tokens-role-trigger-scale-very-light: var(--01_primitives-colors-lagoon-50);
+--00_tokens-role-trigger-scale-light: var(--01_primitives-colors-lagoon-200);
+--00_tokens-role-trigger-scale-medium: var(--01_primitives-colors-lagoon-500);
+--00_tokens-role-trigger-scale-dark: var(--01_primitives-colors-lagoon-700);
+--00_tokens-role-trigger-scale-very-dark: var(--01_primitives-colors-lagoon-950);
+/* modifier */
+--00_tokens-role-modifier-bg-soft: var(--01_primitives-colors-soft-aqua);
+--00_tokens-role-modifier-border: var(--01_primitives-colors-paleaqua-500);
+--00_tokens-role-modifier-fg-soft: var(--01_primitives-colors-stormgreen-transparancy100-0-stormgreen100);
+--00_tokens-role-modifier-bg-solid: var(--01_primitives-colors-paleaqua-400);
+--00_tokens-role-modifier-fg-solid: var(--01_primitives-colors-stormgreen-transparancy100-0-stormgreen100);
+--00_tokens-role-modifier-scale-very-light: var(--01_primitives-colors-paleaqua-50);
+--00_tokens-role-modifier-scale-light: var(--01_primitives-colors-paleaqua-100);
+--00_tokens-role-modifier-scale-medium: var(--01_primitives-colors-paleaqua-200);
+--00_tokens-role-modifier-scale-dark: var(--01_primitives-colors-paleaqua-800);
+--00_tokens-role-modifier-scale-very-dark: var(--01_primitives-colors-paleaqua-950);
+/* specifier */
+--00_tokens-role-specifier-bg-soft: var(--01_primitives-colors-soft-slate);
+--00_tokens-role-specifier-border: var(--01_primitives-colors-arcticbay-700);
+--00_tokens-role-specifier-fg-soft: var(--01_primitives-colors-stormgreen-transparancy100-0-stormgreen100);
+--00_tokens-role-specifier-bg-solid: var(--01_primitives-colors-arcticbay-700);
+--00_tokens-role-specifier-fg-solid: var(--01_primitives-colors-snow-50);
+--00_tokens-role-specifier-scale-very-light: var(--01_primitives-colors-arcticbay-50);
+--00_tokens-role-specifier-scale-light: var(--01_primitives-colors-arcticbay-200);
+--00_tokens-role-specifier-scale-medium: var(--01_primitives-colors-arcticbay-700);
+--00_tokens-role-specifier-scale-dark: var(--01_primitives-colors-arcticbay-900);
+--00_tokens-role-specifier-scale-very-dark: var(--01_primitives-colors-arcticbay-950);
+/* conjunction */
+--00_tokens-role-conjunction-bg-soft: var(--01_primitives-colors-soft-grey);
+--00_tokens-role-conjunction-border: var(--01_primitives-colors-abyss-abyss100);
+--00_tokens-role-conjunction-fg-soft: var(--01_primitives-colors-stormgreen-transparancy100-0-stormgreen100);
+--00_tokens-role-conjunction-bg-solid: var(--01_primitives-colors-abyss-abyss100);
+--00_tokens-role-conjunction-fg-solid: var(--01_primitives-colors-snow-50);
+--00_tokens-role-conjunction-scale-very-light: var(--01_primitives-colors-snow-50);
+--00_tokens-role-conjunction-scale-light: var(--01_primitives-colors-snow-300);
+--00_tokens-role-conjunction-scale-medium: var(--01_primitives-colors-snow-500);
+--00_tokens-role-conjunction-scale-dark: var(--01_primitives-colors-snow-900);
+--00_tokens-role-conjunction-scale-very-dark: var(--01_primitives-colors-abyss-abyss100);
+/* predicate */
+--00_tokens-role-predicate-bg-soft: var(--01_primitives-colors-cashmere-300);
+--00_tokens-role-predicate-border: var(--01_primitives-colors-cashmere-700);
+--00_tokens-role-predicate-fg-soft: var(--01_primitives-colors-stormgreen-transparancy100-0-stormgreen100);
+--00_tokens-role-predicate-bg-solid: var(--01_primitives-colors-cashmere-400);
+--00_tokens-role-predicate-fg-solid: var(--01_primitives-colors-stormgreen-transparancy100-0-stormgreen100);
+--00_tokens-role-predicate-scale-very-light: var(--01_primitives-colors-cashmere-50);
+--00_tokens-role-predicate-scale-light: var(--01_primitives-colors-cashmere-200);
+--00_tokens-role-predicate-scale-medium: var(--01_primitives-colors-cashmere-400);
+--00_tokens-role-predicate-scale-dark: var(--01_primitives-colors-cashmere-700);
+--00_tokens-role-predicate-scale-very-dark: var(--01_primitives-colors-cashmere-950);
+/* relation */
+--00_tokens-role-relation-bg-soft: var(--01_primitives-colors-sand-100);
+--00_tokens-role-relation-border: var(--01_primitives-colors-sand-600);
+--00_tokens-role-relation-fg-soft: var(--01_primitives-colors-stormgreen-transparancy100-0-stormgreen100);
+--00_tokens-role-relation-bg-solid: var(--01_primitives-colors-sand-300);
+--00_tokens-role-relation-fg-solid: var(--01_primitives-colors-stormgreen-transparancy100-0-stormgreen100);
+--00_tokens-role-relation-scale-very-light: var(--01_primitives-colors-sand-50);
+--00_tokens-role-relation-scale-light: var(--01_primitives-colors-sand-200);
+--00_tokens-role-relation-scale-medium: var(--01_primitives-colors-sand-400);
+--00_tokens-role-relation-scale-dark: var(--01_primitives-colors-sand-700);
+--00_tokens-role-relation-scale-very-dark: var(--01_primitives-colors-sand-950);
 
 }
