@@ -1915,3 +1915,17 @@ footer a:hover {
     .principles-grid > div + div .principle { border-left: 1px solid var(--01_primitives-colors-paleaqua-transparancy100-0-paleaqua90); padding-left: 24px; }
 }
     
+
+
+/* long running text: two columns from lg up, single column on smaller screens */
+@media (min-width: 992px) {
+    .text-cols {
+        column-count: 2;
+        column-gap: 56px;
+    }
+    .text-cols p {
+        orphans: 3;
+        widows: 3;
+    }
+    .text-cols > :first-child { margin-top: 0; }
+}
